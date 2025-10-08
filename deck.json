@@ -1,0 +1,77 @@
+{
+  "total": 6,
+  "data": [
+    {
+      "id": 298382824,
+      "name": "雨",
+      "mean": "cơn mưa; mưa; trận mưa",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "110717",
+      "phonetic": "あめ",
+      "remember": null,
+      "comment": "",
+      "image": null
+    },
+    {
+      "id": 298382621,
+      "name": "人名",
+      "mean": "nhân mạng; tên người ; danh tánh",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "143374",
+      "phonetic": "じんめい",
+      "remember": 0,
+      "comment": "",
+      "image": null
+    },
+    {
+      "id": 298382612,
+      "name": "名刺",
+      "mean": "danh thiếp",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "80032",
+      "phonetic": "めいし",
+      "remember": 0,
+      "comment": "",
+      "image": null
+    },
+    {
+      "id": 298380726,
+      "name": "世の中",
+      "mean": "xã hội; thế giới; các thời",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "142275",
+      "phonetic": "よのなか",
+      "remember": 0,
+      "comment": "",
+      "image": null
+    },
+    {
+      "id": 298276340,
+      "name": "この世",
+      "mean": "dương gian\nthế giới này; thời nay; thời đại ngày nay",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "135755",
+      "phonetic": "このよ",
+      "remember": 1,
+      "comment": "",
+      "image": ""
+    },
+    {
+      "id": 298276339,
+      "name": "あの世",
+      "mean": "thế giới bên kia, cõi âm",
+      "categoryId": 6466250,
+      "type": "word",
+      "idx": "-1",
+      "phonetic": "あのよ",
+      "remember": 0,
+      "comment": "test comment",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5Fc8VygE8ecH8cpR5U4BTK6XBTbAE2afT2MHCuy86OAx6T-fXUA0lmOPwm8&amp;s"
+    }
+  ]
+}

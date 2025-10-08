@@ -1,0 +1,7 @@
+{
+  "name": "Mazii Importer",
+  "mod": 1,
+  "supported": ["2.1.54"],
+  "author": "Ichinose",
+  "description": "Import notes from Mazii notebook via API"
+}
